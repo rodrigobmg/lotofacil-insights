@@ -77,14 +77,18 @@ compartilhar com a Google:</p>
 <a href="https://policies.google.com/technologies/partner-sites">Como a Google usa as informações de sites ou apps que usam os nossos serviços</a>
 e na <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>.</p>
 
-<h2>5. Estatísticas de uso e relatórios de falhas (Google Firebase)</h2>
-<p>Para entender como o app é usado e corrigir erros, usamos dois serviços do Google Firebase:</p>
+<h2>5. Estatísticas, avisos e relatórios de falhas (Google Firebase)</h2>
+<p>Para entender como o app é usado, enviar avisos e corrigir erros, usamos serviços do Google Firebase:</p>
 <ul>
   <li><strong>Firebase Analytics</strong>, só depois do seu consentimento quando a lei o exige:
   telas abertas e ações no app (por exemplo, gerar ou salvar jogos, quantidade e tipo de aposta,
   abrir uma notificação), um identificador da instalação do app, modelo do aparelho, sistema
   operacional, idioma e localização aproximada derivada do IP. Não é usado para publicidade
   nem ligado ao seu ID de publicidade. Os números dos seus jogos não são enviados.</li>
+  <li><strong>Firebase Cloud Messaging</strong>: para receber avisos (notificações push) do
+  app, como novidades e concursos especiais, o aparelho recebe um identificador de envio
+  (token) que fica registado no Firebase. Os avisos são enviados a todos os usuários, sem
+  personalização.</li>
   <li><strong>Firebase Crashlytics</strong>: quando o app falha, envia um relatório técnico
   (onde o erro aconteceu, modelo do aparelho, versão do sistema e do app e um identificador da
   instalação), para podermos corrigir o problema.</li>
@@ -100,7 +104,9 @@ e na <a href="https://policies.google.com/privacy">Política de Privacidade da G
   <li><strong>Anúncios personalizados:</strong> você pode redefinir ou excluir o ID de
   publicidade em <em>Configurações → Google → Anúncios</em> no seu aparelho.</li>
   <li><strong>Notificações:</strong> as notificações de resultado são geradas no próprio
-  aparelho e podem ser desativadas nas configurações do Android.</li>
+  aparelho; os avisos do app chegam pelo Firebase Cloud Messaging. Ambos podem ser
+  desativados nas configurações do Android, separadamente ("Resultados" e "Novidades e
+  avisos").</li>
 </ul>
 
 <h2>7. Bases legais</h2>
